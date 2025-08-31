@@ -1,0 +1,5 @@
+.header {
+    width: 100%;
+    padding: clamp(10px, calc((20 / 1440) * 100vw), 40px);
+    background: black;
+}
