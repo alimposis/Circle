@@ -1,0 +1,24 @@
+.aside {
+    padding: calc((50 / 1440) * 100vw) calc((20 / 1440) * 100vw);
+    background: #8a90a3;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: calc((20 / 1440) * 100vw);
+}
+.link {
+    text-decoration: none;
+    color: black;
+    width: fit-content;
+}
+.button {
+    padding: calc((20 / 1440) * 100vw) calc((20 / 1440) * 100vw);
+}
+.wrapper__button {
+    margin-top: auto;
+}

@@ -1,0 +1,11 @@
+.wrapper__svg {
+    display: flex;
+    width: calc((50 / 1440) * 100vw);
+    height: calc((50 / 1440) * 100vw);
+    padding: calc((5 / 1440) * 100vw);
+}
+.svg {
+    position: static;
+    width: 100%;
+    height: 100%;
+}

@@ -4,6 +4,8 @@ import { Footer } from './Footer/Footer';
 import { Header } from './Header/Header';
 import { Sidebar } from './Sidebar/Sidebar';
 
+import styles from './Layout.module.scss';
+
 interface IProps {
     children: ReactNode;
 }
@@ -11,12 +13,14 @@ interface IProps {
 export const Layout = ({ children }: IProps) => {
     return (
         <>
-            <Header />
-            <div>
-                <Sidebar />
-                {children}
+            <div className={styles.wrapper}>
+                <Header />
+                <main className={`container ${styles.container}`}>
+                    <Sidebar />
+                    {children}
+                </main>
+                <Footer />
             </div>
-            <Footer />
         </>
     );
 };

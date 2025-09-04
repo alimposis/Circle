@@ -7,4 +7,23 @@
 body {
     width: 100vw;
     height: 100vh;
+    background: #f5f7fa;
+}
+html,
+body,
+#root {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+.container {
+    max-width: calc((1440 / 1920) * 100vw);
+    margin: auto;
+}
+
+a {
+    border-bottom: 2px solid transparent;
+}
+a.active {
+    border-color: black;
 }

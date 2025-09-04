@@ -1,11 +1,9 @@
-
-import styles from "./Footer.module.scss"
+import styles from './Footer.module.scss';
 
 export const Footer = () => {
-
-    return(
+    return (
         <>
-        <footer className={styles.footer}></footer>
+            <footer className={styles.footer}></footer>
         </>
-    )
-}
+    );
+};
