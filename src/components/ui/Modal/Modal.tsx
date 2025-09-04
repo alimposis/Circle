@@ -12,6 +12,7 @@ export const Modal = ({ state, toggleModal, children }: ModalProps) => {
             const closeTimer = setTimeout(() => {
                 toggleModal();
             }, 15000);
+
             const countdownTimer = setTimeout(() => {
                 setTimeLeft(5);
                 const interval = setInterval(() => {
@@ -24,12 +25,13 @@ export const Modal = ({ state, toggleModal, children }: ModalProps) => {
                     });
                 }, 1000);
             }, 10000);
+
             return () => {
                 clearTimeout(closeTimer);
                 clearTimeout(countdownTimer);
             };
         }
-    }, [state]);
+    }, [state, toggleModal]);
     return (
         <>
             <div className="modalBackground" onClick={toggleModal} />
