@@ -3,3 +3,7 @@
     padding: calc((10 / 1440) * 100vw);
     background: #cbd4e7;
 }
+.main {
+    display: flex;
+    justify-content: space-between;
+}

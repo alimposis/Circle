@@ -1,26 +1,23 @@
-import { NavLink } from 'react-router-dom';
-import { navigationRoutes } from '../../../config/routes/navigationRoutes';
+import { useState } from 'react';
+import Button from '../../ui/Button/Button';
+import { NavigationMenu } from '../../ui/NavigationMenu/NavigationMenu';
+import { AddUserModal } from '../../ui/Modal/UserModal/AddUserModal';
+
 import styles from './Sidebar.module.scss';
-import { Button } from '../../ui/Button/Button';
 
 export const Sidebar = () => {
-    function name() {}
+    const [stateModal, setStateModal] = useState(false);
     return (
         <>
             <aside className={styles.aside}>
-                <nav className={styles.nav}>
-                    {navigationRoutes.map((e, index) => {
-                        return (
-                            <NavLink to={`${e.path}`} key={index} className={styles.link}>
-                                {e.name}
-                            </NavLink>
-                        );
-                    })}
-                </nav>
+                <NavigationMenu />
                 <div className={styles.wrapper__button}>
-                    <Button label="Создать обьект" onClick={name} />
+                    <Button label="Создать обьект" onClick={() => setStateModal(prev => !prev)} />
                 </div>
             </aside>
+            {stateModal && (
+                <AddUserModal state={stateModal} toggleModal={() => setStateModal(prev => !prev)} />
+            )}
         </>
     );
 };

@@ -1,0 +1,15 @@
+.nav {
+    display: flex;
+    flex-direction: column;
+    gap: calc((20 / 1440) * 100vw);
+}
+.link {
+    text-decoration: none;
+    color: black;
+    width: fit-content;
+}
+@media (max-width: 768px) {
+    .nav {
+        gap: calc((10 / 360) * 100vw);
+    }
+}

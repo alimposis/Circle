@@ -2,3 +2,8 @@
     padding: calc((10 / 1440) * 100vw);
     background: #cbd4e7;
 }
+@media (max-width: 768px) {
+    .footer {
+        padding: calc((10 / 360) * 100vw);
+    }
+}

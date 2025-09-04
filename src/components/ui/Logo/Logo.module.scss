@@ -9,3 +9,10 @@
     width: 100%;
     height: 100%;
 }
+@media (max-width: 768px) {
+    .wrapper__svg {
+        width: calc((40 / 360) * 100vw);
+        height: calc((40 / 360) * 100vw);
+        padding: calc((5 / 360) * 100vw);
+    }
+}

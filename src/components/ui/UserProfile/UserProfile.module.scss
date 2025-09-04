@@ -1,0 +1,17 @@
+.wrapper__user {
+    display: flex;
+    flex-direction: column;
+    padding: calc((20 / 1440) * 100vw);
+    border: 2px solid black;
+    border-radius: calc((10 / 1440) * 100vw);
+    gap: calc((10 / 1440) * 100vw);
+    margin: calc((10 / 1440) * 100vw);
+}
+
+@media (max-width: 768px) {
+    .wrapper__user {
+        padding: calc((20 / 360) * 100vw);
+        border-radius: calc((10 / 360) * 100vw);
+        gap: calc((10 / 360) * 100vw);
+    }
+}
